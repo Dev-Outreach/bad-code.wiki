@@ -1,1 +1,1 @@
-Welcome to the bad-code wiki!
+Bad Code Examples
